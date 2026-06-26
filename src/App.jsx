@@ -9,7 +9,7 @@ function App() {
 
   return (
     <>
-     <p>Akmal gey</p>
+     <p>Akmal + Abbos = 😈</p>
     </>
   )
 }
